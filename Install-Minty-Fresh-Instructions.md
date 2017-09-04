@@ -1,0 +1,1 @@
+Trisquel instructions
